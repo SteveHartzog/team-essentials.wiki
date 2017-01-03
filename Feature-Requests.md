@@ -1,5 +1,3 @@
-> Note: Status is reserved for the maintainer.
-
 ## Approved Features
 | Feature Name | Status | Description |
 | --- | --- | --- |
