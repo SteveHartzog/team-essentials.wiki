@@ -24,7 +24,7 @@ Install Team Essentials in VS Code prior to forking it, because this project use
   - No trailing commas
 
 ## TSLint
-TS Lint is a linting tool for TypeScript. Since all of our code is TypeScript we implement the bulk of our code style requirements here. Here are the Newton settings:
+TS Lint is a linting tool for TypeScript. Since all of our code is TypeScript we implement the bulk of our code style requirements here. Here are the settings for this project:
   - max line length = 80
   - class names = Pascal Case
   - tabs/indent = 2 spaces
