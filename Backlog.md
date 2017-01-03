@@ -1,4 +1,3 @@
-## Backlog
 Feature Name|Status|Description
 ---|---|---
 GitHub Issues|:memo:|Add a ViewBar Item for Github Issues<br/>See issue [#2](https://github.com/SteveHartzog/team-essentials/issues/2) for more information.
