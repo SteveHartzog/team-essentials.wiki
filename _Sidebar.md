@@ -6,7 +6,7 @@
 * [[Change Shell | Change Workspace Shell]]
 * [[Debugging Layout | Debugging View Modes]]
 * [[Update Extensions]]
-* [[Statusbar Configuration]]
+* [[Statusbar]]
 * [[Configuration]]
 
 ## Contributing 
