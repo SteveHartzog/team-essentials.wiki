@@ -7,7 +7,8 @@
 * [[Debugging Layout | Debugging View Modes]]
 * [[Update Extensions]]
 * [[Statusbar]]
-* [[Configuration]]
+
+## [[Configuration]]
 
 ## Contributing 
 * [[Commit Guidelines]]
