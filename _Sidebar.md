@@ -4,7 +4,7 @@
 ## Features:
 * [[Filter Explorer]]
 * [[Change Shell | Change Workspace Shell]]
-* [[Debugging Layout | Debugging View Modes]]
+* [[Debugging Layouts]]
 * [[Update Extensions]]
 * [[Statusbar]]
 
