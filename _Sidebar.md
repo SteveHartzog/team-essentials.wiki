@@ -2,10 +2,11 @@
 * [[Multi Root Update]]
 
 ## Features:
-* [[Change Shell | Change Workspace Shell]]
-* [[Configuration]]
-* [[Debugging Layout | Debugging View Modes]]
 * [[Filter Explorer]]
+* [[Change Shell | Change Workspace Shell]]
+* [[Debugging Layout | Debugging View Modes]]
+* [[Update Extensions]]
+* [[Configuration]]
 
 ## Contributing 
 * [[Commit Guidelines]]
