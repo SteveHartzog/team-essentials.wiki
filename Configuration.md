@@ -7,7 +7,7 @@
 
 ### Team Settings
 #### `.vscode/team-essentials/settings.json`
-Place your teams' settings here. Team Essentials even adds intellisense to make this easy.
+Place your teams' settings here. The same way you would normally add settings in `.vscode/settings.json`. However because the vscode settings file must be added to your .gitignore to allow the [[Filter Explorer]] feature to work, you'll need to move your settings here manually (or use the Configuration Wizard).  Team Essentials even adds intellisense to make this easy.
 
 #### `.vscode/team-essentials/filters.json`
 
