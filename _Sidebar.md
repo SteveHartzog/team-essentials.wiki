@@ -3,7 +3,7 @@
 
 ## Features:
 * [[Filter Explorer]]
-* [[Change Shell | Change Workspace Shell]]
+* [[Change Shell]]
 * [[Debugging Layouts]]
 * [[Update Extensions]]
 * [[Statusbar]]
