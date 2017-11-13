@@ -7,5 +7,9 @@
  - **[[Debugging Layouts]]** Allows _you_ to define default debug views when the dev starts or ends a debug session (e.g. switch to debugger, show debug console on start) <small>[:link: [wiki doc](https://github.com/SteveHartzog/team-essentials/wiki/Debugging-View-Modes)]</small>
 
 ### Additional features:
- - **[[Change Shell]]**: Allows you to change your Windows Terminal between Bash, GitBash, PowerShell and CMD via a simple quick pick.
+ - **[[Change Shell]]**: Allows you to change your Windows Terminal quickly to one of the following:
+   1. Bash on Ubuntu
+   2. Git Bash
+   3. PowerShell
+   4. Command Prompt
 
