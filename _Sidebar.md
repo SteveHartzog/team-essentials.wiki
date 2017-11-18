@@ -1,5 +1,6 @@
-## [[Home]]
-* [[Multi Root Update]]
+# [[Home]]
+## [[Release Notes]]
+* 1.0.0: [[Multi Root Update]]
 
 ## Features:
 * [[Filter Explorer]]
