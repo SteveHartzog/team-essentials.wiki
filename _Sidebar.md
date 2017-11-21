@@ -1,5 +1,6 @@
 # [[Home]]
 ## [[Release Notes]]
+* 1.1.0: [[Massive Patch]]
 * 1.0.0: [[Multi Root Update]]
 
 ## Features:
