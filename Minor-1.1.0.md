@@ -1,4 +1,4 @@
-## 1.1.0 - Patch (2017-11-20)
+## 1.1.0 - Minor (2017-11-20)
 
 This release finally squashes a boatload of dumb mistakes that rendered the extension useless in many scenarioes... sorry it should work as expected now.
 - Updated the location of the release notes to: [https://github.com/SteveHartzog/team-essentials/wiki/Release-Notes](https://github.com/SteveHartzog/team-essentials/wiki/Release-Notes).
