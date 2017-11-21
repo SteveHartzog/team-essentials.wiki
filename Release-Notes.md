@@ -1,9 +1,15 @@
-## 1.0.2 - Patch (2017-11-17)
+## 1.1.0 - Patch (2017-11-20)
+This release finally squashes a boatload of dumb mistakes that rendered the extension useless in many scenarioes... sorry it should work as expected now.
+- Updated the location of the release notes to: [https://github.com/SteveHartzog/team-essentials/wiki/Release-Notes](https://github.com/SteveHartzog/team-essentials/wiki/Release-Notes).
+- Wizard's were a little finicky before. Both the New User / Activation & the Configuration ensures they work as expected.
+- Fixed a bug in `Apply Team Extensions` that prevented installations. Whoops.
 
-This release contains a few fixes:
-- A major bug in activation events prevented new users from running the configWizard... or anything for that matter. For all intents and purposes this rendered the extension useless. So yeah. That happened. :(
-- Updated slack badge: `# vscode-dev-community | team-essentials`. This links over to the vscode-dev-community site, from there just go to the #team-essentials channel for general help.
+### Bonus:
+- `Change Windows Shell` now works both in and out of a workspace... and whether Team Essentials is configured or not.
+- Replaced the HUGE gifs with ugly black bars with smaller, clearer gifs that show all of my keystrokes.
+
 
 ## Previous Release Notes
+- 2017-11-17: [[Patch-1.0.2]]
 - 2017-11-15: [[Patch-1.0.1]]
 - 2017-11-13: [[Multi-Root-Update]]
