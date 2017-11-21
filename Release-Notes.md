@@ -16,6 +16,7 @@ This release finally squashes a boatload of dumb mistakes that rendered the exte
 
 
 ## Previous Release Notes
+- 2017-11-20: [[Minor-1.1.0]]
 - 2017-11-17: [[Patch-1.0.2]]
 - 2017-11-15: [[Patch-1.0.1]]
 - 2017-11-13: [[Multi-Root-Update]]
