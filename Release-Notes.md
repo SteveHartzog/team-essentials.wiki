@@ -1,3 +1,9 @@
+## 1.1.1 - Patch (2017-11-20)
+
+Sadly, I pushed 1.1.0 way too fast. Sigh.
+- README.md corrected to point to overall release notes, not the original 1.0 Mult-Root Update.
+- Bonehead override of welcome for testing has been removed.
+
 ## 1.1.0 - Patch (2017-11-20)
 This release finally squashes a boatload of dumb mistakes that rendered the extension useless in many scenarioes... sorry it should work as expected now.
 - Updated the location of the release notes to: [https://github.com/SteveHartzog/team-essentials/wiki/Release-Notes](https://github.com/SteveHartzog/team-essentials/wiki/Release-Notes).
